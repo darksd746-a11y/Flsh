@@ -112,7 +112,7 @@ Flash USDT Sender creates time-limited on-chain transactions using advanced tran
 ### Installation
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/amyxvalen/Flash-USDT-Sender
 cd Flash-USDT-Sender
 ```
 
